@@ -13,7 +13,7 @@ class UnknownLevelEventDataTest {
     void comparesRawPayloadsOnKnownEvents() {
         ByteBuf buffer = Unpooled.buffer();
         try {
-            LevelEventType event = LevelEventType.PARTICLES_TRIAL_SPAWNER_SPAWN;
+            LevelEventType event = LevelEventType.PARTICLES_TRIAL_SPAWNER_BECOME_OMINOUS;
             var packet = new ClientboundLevelEventPacket(event, Vector3i.ZERO, new UnknownLevelEventData(1));
             packet.serialize(buffer);
             var decoded = new ClientboundLevelEventPacket(buffer);
